@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "sans-serif";
+  --font-mono: "Roboto Mono", "monospace";
+}
+
+@variant dark (&:where(.dark, .dark *));
